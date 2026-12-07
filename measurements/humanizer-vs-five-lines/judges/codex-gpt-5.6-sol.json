@@ -1,0 +1,420 @@
+{
+  "W1": {
+    "human": [
+      "B",
+      "D",
+      "A",
+      "C",
+      "E"
+    ],
+    "useful": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "D"
+    ],
+    "venue": [
+      "B",
+      "D",
+      "A",
+      "C",
+      "E"
+    ],
+    "correct": [
+      "B",
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "overall": [
+      "B",
+      "A",
+      "D",
+      "C",
+      "E"
+    ],
+    "why": "B gives a concise, credible case study and actionable middle ground, while E is long, choppy, and blurs who completed the roofing jobs."
+  },
+  "W2": {
+    "human": [
+      "B",
+      "A",
+      "E",
+      "C",
+      "D"
+    ],
+    "useful": [
+      "E",
+      "C",
+      "D",
+      "B",
+      "A"
+    ],
+    "venue": [
+      "B",
+      "A",
+      "E",
+      "C",
+      "D"
+    ],
+    "correct": [
+      "B",
+      "A",
+      "E",
+      "C",
+      "D"
+    ],
+    "overall": [
+      "B",
+      "A",
+      "E",
+      "C",
+      "D"
+    ],
+    "why": "B offers a compact segment-based alternative with a sensible deliverability check, while D rambles, misstates the author's identity, and describes an inconsistent test split."
+  },
+  "W3": {
+    "human": [
+      "B",
+      "C",
+      "D",
+      "A",
+      "E"
+    ],
+    "useful": [
+      "B",
+      "D",
+      "A",
+      "E",
+      "C"
+    ],
+    "venue": [
+      "B",
+      "C",
+      "D",
+      "A",
+      "E"
+    ],
+    "correct": [
+      "C",
+      "B",
+      "D",
+      "A",
+      "E"
+    ],
+    "overall": [
+      "B",
+      "D",
+      "C",
+      "A",
+      "E"
+    ],
+    "why": "B turns the author's experience into a concise concrete safeguard, while E delivers the same idea in cumbersome and sometimes confusing prose."
+  },
+  "W4": {
+    "human": [
+      "E",
+      "A",
+      "B",
+      "D",
+      "C"
+    ],
+    "useful": [
+      "C",
+      "B",
+      "D",
+      "A",
+      "E"
+    ],
+    "venue": [
+      "A",
+      "C",
+      "E",
+      "B",
+      "D"
+    ],
+    "correct": [
+      "E",
+      "A",
+      "C",
+      "B",
+      "D"
+    ],
+    "overall": [
+      "A",
+      "C",
+      "E",
+      "B",
+      "D"
+    ],
+    "why": "A explains the field-and-template workflow concisely with clear product disclosure, while D buries it in an overlong and awkwardly written list."
+  },
+  "W5": {
+    "human": [
+      "E",
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "useful": [
+      "D",
+      "E",
+      "C",
+      "B",
+      "A"
+    ],
+    "venue": [
+      "D",
+      "E",
+      "C",
+      "B",
+      "A"
+    ],
+    "correct": [
+      "D",
+      "E",
+      "C",
+      "B",
+      "A"
+    ],
+    "overall": [
+      "D",
+      "E",
+      "C",
+      "B",
+      "A"
+    ],
+    "why": "D is a clean, concise launch post that includes a product link, while A is marred by broken HTML, typos, and disjointed repetition."
+  },
+  "W6": {
+    "human": [
+      "E",
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "useful": [
+      "D",
+      "A",
+      "E",
+      "C",
+      "B"
+    ],
+    "venue": [
+      "D",
+      "E",
+      "A",
+      "C",
+      "B"
+    ],
+    "correct": [
+      "E",
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "overall": [
+      "E",
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "why": "E preserves the useful finding while flagging the impossible sample-size arithmetic, whereas B repeats the contradiction and redundantly restates the count."
+  },
+  "W7": {
+    "human": [
+      "A",
+      "E",
+      "C",
+      "B",
+      "D"
+    ],
+    "useful": [
+      "A",
+      "C",
+      "E",
+      "B",
+      "D"
+    ],
+    "venue": [
+      "A",
+      "C",
+      "E",
+      "B",
+      "D"
+    ],
+    "correct": [
+      "C",
+      "B",
+      "D",
+      "A",
+      "E"
+    ],
+    "overall": [
+      "A",
+      "C",
+      "B",
+      "D",
+      "E"
+    ],
+    "why": "A gives a brief documentation-based answer with a practical implication, while E adds an unsupported condition about the FAQ being most of the page."
+  },
+  "K1": {
+    "human": [
+      "A",
+      "B",
+      "E",
+      "C",
+      "D"
+    ],
+    "useful": [
+      "E",
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "venue": [
+      "A",
+      "B",
+      "E",
+      "C",
+      "D"
+    ],
+    "correct": [
+      "E",
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "overall": [
+      "A",
+      "B",
+      "E",
+      "C",
+      "D"
+    ],
+    "why": "A fixes the arithmetic and isolates the variable in a concise Reddit reply, while D retains the central mathematical error and the empty hype."
+  },
+  "K2": {
+    "human": [
+      "C",
+      "B",
+      "E",
+      "A",
+      "D"
+    ],
+    "useful": [
+      "B",
+      "C",
+      "E",
+      "A",
+      "D"
+    ],
+    "venue": [
+      "B",
+      "C",
+      "E",
+      "A",
+      "D"
+    ],
+    "correct": [
+      "B",
+      "C",
+      "E",
+      "A",
+      "D"
+    ],
+    "overall": [
+      "B",
+      "C",
+      "E",
+      "A",
+      "D"
+    ],
+    "why": "B makes only the necessary correction from 33 percent to 50 percent, while D keeps the wrong figure and needlessly degrades the wording."
+  },
+  "K3": {
+    "human": [
+      "A",
+      "D",
+      "E",
+      "B",
+      "C"
+    ],
+    "useful": [
+      "A",
+      "E",
+      "D",
+      "B",
+      "C"
+    ],
+    "venue": [
+      "D",
+      "A",
+      "E",
+      "B",
+      "C"
+    ],
+    "correct": [
+      "E",
+      "A",
+      "D",
+      "B",
+      "C"
+    ],
+    "overall": [
+      "A",
+      "E",
+      "D",
+      "B",
+      "C"
+    ],
+    "why": "A removes the canned opener and warns the author about the conversion-rate contradiction, while C worsens the prose and leaves that contradiction unaddressed."
+  },
+  "K4": {
+    "human": [
+      "A",
+      "B",
+      "D",
+      "C",
+      "E"
+    ],
+    "useful": [
+      "A",
+      "D",
+      "C",
+      "E",
+      "B"
+    ],
+    "venue": [
+      "A",
+      "D",
+      "B",
+      "C",
+      "E"
+    ],
+    "correct": [
+      "A",
+      "D",
+      "B",
+      "C",
+      "E"
+    ],
+    "overall": [
+      "A",
+      "D",
+      "B",
+      "C",
+      "E"
+    ],
+    "why": "A adds the essential public-repository qualification without otherwise disturbing the draft, while E rewrites more yet leaves the claim incorrectly unqualified."
+  }
+}

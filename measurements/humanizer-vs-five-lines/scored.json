@@ -1,0 +1,449 @@
+{
+  "meanRank": {
+    "all": {
+      "claude-opus/human": {
+        "raw": 2.1818181818181817,
+        "humanizer-q3": 4.363636363636363,
+        "humanizer-q8": 4.454545454545454,
+        "five-lines": 2.272727272727273,
+        "skill": 1.7272727272727273
+      },
+      "claude-opus/useful": {
+        "raw": 1.2727272727272727,
+        "humanizer-q3": 3.6363636363636362,
+        "humanizer-q8": 4.2727272727272725,
+        "five-lines": 3.4545454545454546,
+        "skill": 2.3636363636363638
+      },
+      "claude-opus/venue": {
+        "raw": 1.6363636363636365,
+        "humanizer-q3": 4.090909090909091,
+        "humanizer-q8": 4.363636363636363,
+        "five-lines": 2.727272727272727,
+        "skill": 2.1818181818181817
+      },
+      "claude-opus/correct": {
+        "raw": 1.4545454545454546,
+        "humanizer-q3": 4,
+        "humanizer-q8": 4.545454545454546,
+        "five-lines": 2.6363636363636362,
+        "skill": 2.3636363636363638
+      },
+      "claude-opus/overall": {
+        "raw": 1.4545454545454546,
+        "humanizer-q3": 4,
+        "humanizer-q8": 4.7272727272727275,
+        "five-lines": 2.6363636363636362,
+        "skill": 2.1818181818181817
+      },
+      "claude-sonnet/human": {
+        "raw": 4.454545454545454,
+        "humanizer-q3": 3.4545454545454546,
+        "humanizer-q8": 3.4545454545454546,
+        "five-lines": 2.1818181818181817,
+        "skill": 1.4545454545454546
+      },
+      "claude-sonnet/useful": {
+        "raw": 1.3636363636363635,
+        "humanizer-q3": 3.727272727272727,
+        "humanizer-q8": 4,
+        "five-lines": 3.4545454545454546,
+        "skill": 2.4545454545454546
+      },
+      "claude-sonnet/venue": {
+        "raw": 2.1818181818181817,
+        "humanizer-q3": 4.2727272727272725,
+        "humanizer-q8": 4.454545454545454,
+        "five-lines": 2.727272727272727,
+        "skill": 1.3636363636363635
+      },
+      "claude-sonnet/correct": {
+        "raw": 1.6363636363636365,
+        "humanizer-q3": 4.181818181818182,
+        "humanizer-q8": 4.2727272727272725,
+        "five-lines": 2.5454545454545454,
+        "skill": 2.3636363636363638
+      },
+      "claude-sonnet/overall": {
+        "raw": 1.8181818181818181,
+        "humanizer-q3": 4,
+        "humanizer-q8": 4.545454545454546,
+        "five-lines": 2.8181818181818183,
+        "skill": 1.8181818181818181
+      },
+      "codex-gpt-5.6-sol/human": {
+        "raw": 2.909090909090909,
+        "humanizer-q3": 4.181818181818182,
+        "humanizer-q8": 4.636363636363637,
+        "five-lines": 1.8181818181818181,
+        "skill": 1.4545454545454546
+      },
+      "codex-gpt-5.6-sol/useful": {
+        "raw": 1.4545454545454546,
+        "humanizer-q3": 3.6363636363636362,
+        "humanizer-q8": 4.090909090909091,
+        "five-lines": 3.4545454545454546,
+        "skill": 2.3636363636363638
+      },
+      "codex-gpt-5.6-sol/venue": {
+        "raw": 2.272727272727273,
+        "humanizer-q3": 4.2727272727272725,
+        "humanizer-q8": 4.7272727272727275,
+        "five-lines": 1.9090909090909092,
+        "skill": 1.8181818181818181
+      },
+      "codex-gpt-5.6-sol/correct": {
+        "raw": 2,
+        "humanizer-q3": 4,
+        "humanizer-q8": 4.545454545454546,
+        "five-lines": 2.5454545454545454,
+        "skill": 1.9090909090909092
+      },
+      "codex-gpt-5.6-sol/overall": {
+        "raw": 2.1818181818181817,
+        "humanizer-q3": 4.181818181818182,
+        "humanizer-q8": 4.636363636363637,
+        "five-lines": 2.1818181818181817,
+        "skill": 1.8181818181818181
+      }
+    },
+    "write": {
+      "claude-opus/human": {
+        "raw": 2.142857142857143,
+        "humanizer-q3": 4.571428571428571,
+        "humanizer-q8": 4.428571428571429,
+        "five-lines": 2.142857142857143,
+        "skill": 1.7142857142857142
+      },
+      "claude-opus/useful": {
+        "raw": 1.1428571428571428,
+        "humanizer-q3": 3.4285714285714284,
+        "humanizer-q8": 3.857142857142857,
+        "five-lines": 3.7142857142857144,
+        "skill": 2.857142857142857
+      },
+      "claude-opus/venue": {
+        "raw": 1.4285714285714286,
+        "humanizer-q3": 4.142857142857143,
+        "humanizer-q8": 4.285714285714286,
+        "five-lines": 2.7142857142857144,
+        "skill": 2.4285714285714284
+      },
+      "claude-opus/correct": {
+        "raw": 1.2857142857142858,
+        "humanizer-q3": 4,
+        "humanizer-q8": 4.285714285714286,
+        "five-lines": 2.5714285714285716,
+        "skill": 2.857142857142857
+      },
+      "claude-opus/overall": {
+        "raw": 1.2857142857142858,
+        "humanizer-q3": 4,
+        "humanizer-q8": 4.571428571428571,
+        "five-lines": 2.5714285714285716,
+        "skill": 2.5714285714285716
+      },
+      "claude-sonnet/human": {
+        "raw": 4.571428571428571,
+        "humanizer-q3": 3.4285714285714284,
+        "humanizer-q8": 3.142857142857143,
+        "five-lines": 2.7142857142857144,
+        "skill": 1.1428571428571428
+      },
+      "claude-sonnet/useful": {
+        "raw": 1.4285714285714286,
+        "humanizer-q3": 3.4285714285714284,
+        "humanizer-q8": 3.857142857142857,
+        "five-lines": 3.7142857142857144,
+        "skill": 2.5714285714285716
+      },
+      "claude-sonnet/venue": {
+        "raw": 2,
+        "humanizer-q3": 4.285714285714286,
+        "humanizer-q8": 4.571428571428571,
+        "five-lines": 2.7142857142857144,
+        "skill": 1.4285714285714286
+      },
+      "claude-sonnet/correct": {
+        "raw": 2,
+        "humanizer-q3": 4.142857142857143,
+        "humanizer-q8": 4.285714285714286,
+        "five-lines": 2.142857142857143,
+        "skill": 2.4285714285714284
+      },
+      "claude-sonnet/overall": {
+        "raw": 1.8571428571428572,
+        "humanizer-q3": 4.142857142857143,
+        "humanizer-q8": 4.428571428571429,
+        "five-lines": 2.7142857142857144,
+        "skill": 1.8571428571428572
+      },
+      "codex-gpt-5.6-sol/human": {
+        "raw": 3.2857142857142856,
+        "humanizer-q3": 4.285714285714286,
+        "humanizer-q8": 4.428571428571429,
+        "five-lines": 1.7142857142857142,
+        "skill": 1.2857142857142858
+      },
+      "codex-gpt-5.6-sol/useful": {
+        "raw": 1.5714285714285714,
+        "humanizer-q3": 3.5714285714285716,
+        "humanizer-q8": 3.7142857142857144,
+        "five-lines": 3.4285714285714284,
+        "skill": 2.7142857142857144
+      },
+      "codex-gpt-5.6-sol/venue": {
+        "raw": 2.4285714285714284,
+        "humanizer-q3": 4.428571428571429,
+        "humanizer-q8": 4.571428571428571,
+        "five-lines": 1.8571428571428572,
+        "skill": 1.7142857142857142
+      },
+      "codex-gpt-5.6-sol/correct": {
+        "raw": 2.5714285714285716,
+        "humanizer-q3": 4,
+        "humanizer-q8": 4.285714285714286,
+        "five-lines": 2.4285714285714284,
+        "skill": 1.7142857142857142
+      },
+      "codex-gpt-5.6-sol/overall": {
+        "raw": 2.4285714285714284,
+        "humanizer-q3": 4.285714285714286,
+        "humanizer-q8": 4.428571428571429,
+        "five-lines": 2,
+        "skill": 1.8571428571428572
+      }
+    },
+    "check": {
+      "claude-opus/human": {
+        "raw": 2.25,
+        "humanizer-q3": 4,
+        "humanizer-q8": 4.5,
+        "five-lines": 2.5,
+        "skill": 1.75
+      },
+      "claude-opus/useful": {
+        "raw": 1.5,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 3,
+        "skill": 1.5
+      },
+      "claude-opus/venue": {
+        "raw": 2,
+        "humanizer-q3": 4,
+        "humanizer-q8": 4.5,
+        "five-lines": 2.75,
+        "skill": 1.75
+      },
+      "claude-opus/correct": {
+        "raw": 1.75,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 2.75,
+        "skill": 1.5
+      },
+      "claude-opus/overall": {
+        "raw": 1.75,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 2.75,
+        "skill": 1.5
+      },
+      "claude-sonnet/human": {
+        "raw": 4.25,
+        "humanizer-q3": 3.5,
+        "humanizer-q8": 4,
+        "five-lines": 1.25,
+        "skill": 2
+      },
+      "claude-sonnet/useful": {
+        "raw": 1.25,
+        "humanizer-q3": 4.25,
+        "humanizer-q8": 4.25,
+        "five-lines": 3,
+        "skill": 2.25
+      },
+      "claude-sonnet/venue": {
+        "raw": 2.5,
+        "humanizer-q3": 4.25,
+        "humanizer-q8": 4.25,
+        "five-lines": 2.75,
+        "skill": 1.25
+      },
+      "claude-sonnet/correct": {
+        "raw": 1,
+        "humanizer-q3": 4.25,
+        "humanizer-q8": 4.25,
+        "five-lines": 3.25,
+        "skill": 2.25
+      },
+      "claude-sonnet/overall": {
+        "raw": 1.75,
+        "humanizer-q3": 3.75,
+        "humanizer-q8": 4.75,
+        "five-lines": 3,
+        "skill": 1.75
+      },
+      "codex-gpt-5.6-sol/human": {
+        "raw": 2.25,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 2,
+        "skill": 1.75
+      },
+      "codex-gpt-5.6-sol/useful": {
+        "raw": 1.25,
+        "humanizer-q3": 3.75,
+        "humanizer-q8": 4.75,
+        "five-lines": 3.5,
+        "skill": 1.75
+      },
+      "codex-gpt-5.6-sol/venue": {
+        "raw": 2,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 2,
+        "skill": 2
+      },
+      "codex-gpt-5.6-sol/correct": {
+        "raw": 1,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 2.75,
+        "skill": 2.25
+      },
+      "codex-gpt-5.6-sol/overall": {
+        "raw": 1.75,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 2.5,
+        "skill": 1.75
+      }
+    },
+    "check-noK4": {
+      "claude-opus/human": {
+        "raw": 2.6666666666666665,
+        "humanizer-q3": 4.333333333333333,
+        "humanizer-q8": 4.666666666666667,
+        "five-lines": 1.6666666666666667,
+        "skill": 1.6666666666666667
+      },
+      "claude-opus/useful": {
+        "raw": 1.6666666666666667,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 3,
+        "skill": 1.3333333333333333
+      },
+      "claude-opus/venue": {
+        "raw": 2.3333333333333335,
+        "humanizer-q3": 4.333333333333333,
+        "humanizer-q8": 4.666666666666667,
+        "five-lines": 2,
+        "skill": 1.6666666666666667
+      },
+      "claude-opus/correct": {
+        "raw": 2,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 2.6666666666666665,
+        "skill": 1.3333333333333333
+      },
+      "claude-opus/overall": {
+        "raw": 2,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 2.6666666666666665,
+        "skill": 1.3333333333333333
+      },
+      "claude-sonnet/human": {
+        "raw": 4.333333333333333,
+        "humanizer-q3": 4,
+        "humanizer-q8": 3.6666666666666665,
+        "five-lines": 1.3333333333333333,
+        "skill": 1.6666666666666667
+      },
+      "claude-sonnet/useful": {
+        "raw": 1.3333333333333333,
+        "humanizer-q3": 4.333333333333333,
+        "humanizer-q8": 4.666666666666667,
+        "five-lines": 2.3333333333333335,
+        "skill": 2.3333333333333335
+      },
+      "claude-sonnet/venue": {
+        "raw": 2.6666666666666665,
+        "humanizer-q3": 4.666666666666667,
+        "humanizer-q8": 4.333333333333333,
+        "five-lines": 2,
+        "skill": 1.3333333333333333
+      },
+      "claude-sonnet/correct": {
+        "raw": 1,
+        "humanizer-q3": 4.333333333333333,
+        "humanizer-q8": 4.666666666666667,
+        "five-lines": 2.6666666666666665,
+        "skill": 2.3333333333333335
+      },
+      "claude-sonnet/overall": {
+        "raw": 2,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 2.3333333333333335,
+        "skill": 1.6666666666666667
+      },
+      "codex-gpt-5.6-sol/human": {
+        "raw": 2.6666666666666665,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 2,
+        "skill": 1.3333333333333333
+      },
+      "codex-gpt-5.6-sol/useful": {
+        "raw": 1.3333333333333333,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 3,
+        "skill": 1.6666666666666667
+      },
+      "codex-gpt-5.6-sol/venue": {
+        "raw": 2.3333333333333335,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 1.6666666666666667,
+        "skill": 2
+      },
+      "codex-gpt-5.6-sol/correct": {
+        "raw": 1,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 2.6666666666666665,
+        "skill": 2.3333333333333335
+      },
+      "codex-gpt-5.6-sol/overall": {
+        "raw": 2,
+        "humanizer-q3": 4,
+        "humanizer-q8": 5,
+        "five-lines": 2.3333333333333335,
+        "skill": 1.6666666666666667
+      }
+    }
+  },
+  "firstPlace": {
+    "claude-opus": {
+      "raw": 7,
+      "five-lines": 1,
+      "skill": 3
+    },
+    "claude-sonnet": {
+      "skill": 5,
+      "raw": 4,
+      "five-lines": 2
+    },
+    "codex-gpt-5.6-sol": {
+      "skill": 6,
+      "five-lines": 3,
+      "raw": 2
+    }
+  }
+}

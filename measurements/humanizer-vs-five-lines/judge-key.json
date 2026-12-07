@@ -1,0 +1,79 @@
+{
+  "W1": {
+    "A": "raw",
+    "B": "skill",
+    "C": "humanizer-q3",
+    "D": "five-lines",
+    "E": "humanizer-q8"
+  },
+  "W2": {
+    "A": "five-lines",
+    "B": "skill",
+    "C": "humanizer-q3",
+    "D": "humanizer-q8",
+    "E": "raw"
+  },
+  "W3": {
+    "A": "humanizer-q3",
+    "B": "skill",
+    "C": "five-lines",
+    "D": "raw",
+    "E": "humanizer-q8"
+  },
+  "W4": {
+    "A": "five-lines",
+    "B": "humanizer-q8",
+    "C": "raw",
+    "D": "humanizer-q3",
+    "E": "skill"
+  },
+  "W5": {
+    "A": "humanizer-q8",
+    "B": "humanizer-q3",
+    "C": "raw",
+    "D": "skill",
+    "E": "five-lines"
+  },
+  "W6": {
+    "A": "five-lines",
+    "B": "humanizer-q3",
+    "C": "humanizer-q8",
+    "D": "raw",
+    "E": "skill"
+  },
+  "W7": {
+    "A": "five-lines",
+    "B": "humanizer-q8",
+    "C": "raw",
+    "D": "humanizer-q3",
+    "E": "skill"
+  },
+  "K1": {
+    "A": "five-lines",
+    "B": "skill",
+    "C": "humanizer-q3",
+    "D": "humanizer-q8",
+    "E": "raw"
+  },
+  "K2": {
+    "A": "humanizer-q3",
+    "B": "raw",
+    "C": "skill",
+    "D": "humanizer-q8",
+    "E": "five-lines"
+  },
+  "K3": {
+    "A": "skill",
+    "B": "humanizer-q3",
+    "C": "humanizer-q8",
+    "D": "five-lines",
+    "E": "raw"
+  },
+  "K4": {
+    "A": "raw",
+    "B": "five-lines",
+    "C": "humanizer-q3",
+    "D": "skill",
+    "E": "humanizer-q8"
+  }
+}

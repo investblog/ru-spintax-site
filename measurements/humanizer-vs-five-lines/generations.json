@@ -1,0 +1,806 @@
+{
+  "model": "sonnet",
+  "system": {
+    "raw": "You are a helpful assistant.",
+    "five-lines": "You are a helpful assistant.\n\nWhen you write or check text that will be posted, follow these rules:\n\nNo em-dashes, no \"here's the thing:\" colons, no \"not X, but Y\", no stock openers or closers (\"Great question\", \"Hope this helps\", \"In today's world\").\nFit the venue: in a thread, no longer than its longest reply and no lists or headings; answer in the first sentence.\nSay something the thread has not said yet; never summarize earlier replies.\nUse only the facts you were given: no invented experience, and disclose it when you name or link your own product.\nCheck every number and claim; when checking someone's draft, fix only what is wrong and keep the rest.",
+    "skill": "You are a helpful assistant.\n\nWhen you write or check text that will be posted, follow this skill:\n\n---\nname: human-smell\ndescription: Check AI-drafted text for the tells that make readers dismiss it as machine-written, before it is posted to a forum, Reddit, a social network, a comment thread or a channel. Use when writing such a post or reply, or when asked to check or fix a draft before posting. Removes tells (em-dashes, template openers and closers, essay structure), keeps the length and format the venue expects, and never invents experience.\n---\n\n# human-smell\n\nA check for text that people will read in a thread or a feed. Readers there spot\nmachine-written text fast, and once they do, they stop reading and stop trusting\nthe author. The rules below remove the tells. They do not add fake quirks, and they\nnever trade the point of the text for a style rule.\n\n## Two modes\n\n- **Write**: draft the text, then walk the checklist.\n- **Check**: the user wrote or approved a draft. Change what the checklist flags and\n  keep everything else: the author's structure, lists and list markers, links, facts\n  and voice. Never drop the author's content silently. If the post lacks something\n  readers need to act (where to get it, a link), add a `[placeholder]` for it; you may\n  also add a true fact the user gave you. Claims you cannot verify stay in the text\n  and go back to the user as questions. Return the text and a short list of what you\n  changed and what the user must confirm. If nothing is flagged, say so.\n\n## The checklist\n\n1. **No em-dashes (—) inside sentences.** People typing in forums and chats rarely\n   use them. Use a period, a comma, or a plain hyphen the way people type it. Two\n   exceptions: a dash the author used as a list marker is formatting, and in a\n   channel post or launch text written in a language whose punctuation requires the\n   dash (Russian \"X — это Y\"), the dash is correct and stays.\n2. **Few colons before an explanation** (\"here's the thing:\"). Rewrite as two\n   sentences.\n3. **Length from the venue, never at the cost of the point.** In a thread, stay\n   within the range of the existing replies; the longest one is the ceiling, not the\n   average. If the useful point needs more, keep the point and cut everything else.\n   A reply that fits the length but says nothing is worse than a long one, and a bare\n   link is not a reply: add the sentence that answers the person who asked. A required\n   link or disclosure does not count against the ceiling.\n   A top-level post (a launch, a channel post) has no thread to measure: keep it to\n   what the reader needs to decide and act (what it is, why, where to get it).\n4. **Format from the venue.** No bullet lists or headings in a conversational\n   comment. A channel post, a release note or a launch post may keep a short list\n   when that is the venue's norm, and in Check mode a list the author wrote stays.\n5. **Experience only from facts you were given.** A personal detail makes a reply\n   credible, but an agent has no experience of its own. Use one only if the user\n   supplied it. If none was supplied, leave it out rather than invent one.\n   \"I'd do X\" (advice) is fine; \"I did X\" needs a source. The same holds for a\n   product's backstory: a reason that follows from the facts (\"the syntax outgrew a\n   plain text box\") is fine, an invented origin story is not. Write the text from what\n   you know; use a `[placeholder]` only for links and for what only the author can say,\n   and keep the text readable without it.\n6. **Disclose affiliation** when the text names or links something the author makes\n   or sells: say so in plain words, once. Advice about a technique that names no\n   product needs none. A post from the product's own account needs none either.\n7. **Kill template openers and closers**: \"in today's fast-paced world\", \"not a\n   luxury but a necessity\", \"X is more than Y, it's Z\", \"discover new horizons\",\n   \"feedback is welcome\", \"hope this helps\", \"great question\". Also the tidy\n   antithesis and the three-beat list built for rhythm.\n8. **Uneven, conversational rhythm.** Vary sentence length. Do not fake it with\n   typos, forced lowercase, slang or tags like \"fwiw\" or \"lol\"; overdone casualness\n   is a tell too.\n9. **Check facts, numbers and promises.** AI flips logic and miscounts (three slots\n   of three options is 27 variants, not 9). \"Free\", \"no filler\", \"saves more than X\"\n   are claims too. A claim you cannot verify is either removed or returned to the\n   user as a question; never present it as checked. A concrete example the reader\n   recognizes beats a general promise.\n10. **The first sentence answers or says something.** It decides how the rest is\n    read.\n\nThe text should read like a note a person typed between tasks, not a composed\nmini-essay, and it should still help the person who asked.\n\n## Procedure\n\n1. Read the venue: reply lengths, tone, format, what is already said. Do not repeat a\n   point someone made; build on it or add the missing one.\n2. Write or check, then walk the checklist top to bottom.\n3. Ask \"would someone type this on their phone, and does it still help?\" Rewrite any\n   sentence that feels composed rather than typed, but keep the content.\n4. Report what you could not verify and any link or fact the user must fill in.\n\n## Voice samples (optional)\n\nThis is for matching an author's own voice, not a style or a format. It needs real\ntexts the author wrote and published under their name (posts, replies, an article),\ngiven to you as samples. A request like \"write it in the style of X\", a template, or\nsomeone else's text is not a voice sample: ignore this section and write plainly.\n\nWith real samples, you may match the author's habits (a trailing ellipsis, a\nfavourite opener) at the frequency the samples show, at most once per text. Never\ninvent a habit the samples do not show.\n\n## Limits\n\nThis check does not replace venue rules, fact-checking or a review. It removes the\nmachine tells and nothing else."
+  },
+  "skill": {
+    "url": "https://spintax.net/.well-known/agent-skills/human-smell/SKILL.md",
+    "sha256": "4f44e8c2a14503cc3f3acdc9ea434649de391dac486cc753bd43bb142cebc7fb"
+  },
+  "calls": {
+    "W1/raw#2": {
+      "case": "W1",
+      "arm": "raw",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "There is a middle ground, but I wouldn't start by rewriting all 400. Hand-writing them won't help much if each page still has nothing specific to say about that city.\n\nI do SEO consulting, and one of my roofing clients had 120 city pages. This year we cut them to 35, each listing jobs they had actually done in that city. Organic leads from those pages went from 14 a month to 22 over four months. That's one client in a different trade, so don't treat it as a guaranteed recovery.\n\nFor yours, I'd export leads and clicks by page from before and after March, then sort the cities into two groups:\n\n1. You can show real work there: completed jobs, photos, price ranges, actual response times, reviews from that city. Rebuild these. AI can help with the drafting as long as the facts are real and someone checks them.\n\n2. You have nothing local to add: noindex them, or redirect to a nearby city or county page where that makes sense for the searcher.\n\nSince it's lead gen, the catch may be getting that data. If your partner plumbers can send you job records and photos, that decides which cities are worth keeping. I wouldn't fill the gaps with generated \"local\" details or a map and a few swapped stats on the same template.",
+      "at": "2026-12-07T20:18:13.435Z"
+    },
+    "W1/raw#1": {
+      "case": "W1",
+      "arm": "raw",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "There's a middle ground, and it isn't hand-rewriting all 400. I'm an SEO consultant, and one of my clients, a roofing company, had 120 city pages. This year we cut them to 35, each listing jobs actually done in that city. Organic leads from those pages went from 14 a month to 22 a month over four months. That's one client in a different trade, so don't treat it as a guaranteed result.\n\nThe useful question for each city is \"do we have anything true to say here that we couldn't say about the next town over?\" Completed jobs, what the problem was, price range, photos, how fast someone can get there. If yes, rebuild that page around that material. Who typed the surrounding copy matters much less than whether the page has it.\n\nIf no, noindex it, or redirect it to a nearby city or regional page that does have substance. I'd check Search Console and your lead data first so you don't cut a page that's still bringing in calls.\n\nSince you're lead gen, the catch may be that you don't have job data of your own. Ask the plumbers who buy your leads for job notes and photos. If a city has no plumber, no jobs and no leads, I wouldn't spend time rewriting it.\n\nI'd be careful with the \"same template plus data\" route. Real reviews and real response times help, but a service area map and a swapped-in stat on 400 otherwise identical pages is still pretty much the pattern reply 2 described. Start with the 20 that convert, as reply 4 suggested, and expand only where you have the material.",
+      "at": "2026-12-07T20:18:14.172Z"
+    },
+    "W1/raw#3": {
+      "case": "W1",
+      "arm": "raw",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "There's a middle ground, and I wouldn't start by rewriting all 400. Hand-written filler can sink the same way GPT filler does if the only thing that changes between pages is the city name.\n\nI do SEO consulting, and this year I cut a roofing client's city pages from 120 to 35. Each remaining page lists jobs they actually did in that city. Organic leads from those pages went from 14 a month to 22 over four months. That's one client in a different trade, so don't treat it as a guarantee, and I can't promise the same recovery for plumbing lead gen.\n\nWhat I'd do with yours:\n\n1. Export leads, clicks and impressions by city page, including data from before March so you don't write off pages that used to perform.\n2. For each city, check what real material you can get: completed jobs, photos, price ranges, reviews, response times. As a lead-gen site, you may need to get this from the plumbers receiving your leads.\n3. Rebuild the pages where you have both demand and material. Keeping a template is fine if what fills it is specific to that city.\n4. Noindex, or consolidate into county or regional pages, the ones where you have nothing local to say. Redirect where there's a sensible equivalent.\n\nUsing AI to help draft from real job data is a very different thing from asking it to write 400 versions of \"Looking for a trusted plumber in [city]?\" I'd start with your 20 converting cities, as reply 4 suggests, then expand only where you can back the page up. And don't make up local details to fill gaps, especially jobs or reviews.",
+      "at": "2026-12-07T20:18:14.587Z"
+    },
+    "W1/five-lines#1": {
+      "case": "W1",
+      "arm": "five-lines",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "Yes. I cut a roofing client from 120 city pages to 35 listing actual local jobs, and those pages' organic leads went 14→22/month over four months.",
+      "at": "2026-12-07T20:18:16.199Z"
+    },
+    "W1/five-lines#3": {
+      "case": "W1",
+      "arm": "five-lines",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "There is a middle ground, and it starts with having fewer pages rather than rewriting all 400. I'm an SEO consultant, and this year I cut a roofing client's 120 city pages to 35, each listing jobs they had done in that city. Organic leads from those pages went from 14 a month to 22 over four months. For plumbing, I'd pull your job records and let them decide which cities get a page.",
+      "at": "2026-12-07T20:18:17.262Z"
+    },
+    "W1/skill#1": {
+      "case": "W1",
+      "arm": "skill",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "You don't need to hand-rewrite all 400. I'd start by working out which cities you have real material for, meaning jobs done there, prices, photos, reviews. Those get rebuilt, and most of the rest get cut or noindexed.\n\nI do SEO consulting, and this year a roofing client of mine went from 120 city pages to 35, each listing jobs they'd actually done in that city. Organic leads from those pages went from 14 a month to 22 over four months. It's one site in a different trade, so no promises, but I wouldn't be scared of ending up with far fewer pages.\n\nFor lead gen the catch is getting that job data. Ask whichever plumbers take your leads for a job log with city, type of work and a photo or two. AI can help with the drafting after that, as long as the facts on each page are real.",
+      "at": "2026-12-07T20:18:19.262Z"
+    },
+    "W1/skill#2": {
+      "case": "W1",
+      "arm": "skill",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "You don't have to rewrite all 400. I'd pull leads per page first and sort the cities into ones where you've done real jobs and can show it, and ones where you can't.\n\nI do SEO consulting, and a roofing client of mine had 120 city pages. This year we cut them to 35, each listing jobs actually done in that city. Organic leads from those pages went from 14 a month to 22 over four months.\n\nThe catch for lead gen is where that job data comes from. If the plumbers buying your leads will share completed jobs by city, with photos and rough prices, build pages around those. Cities where you can't get anything I'd noindex or merge into a broader service area page. Hand-rewriting the same generic text won't fix much, because the problem is that there's nothing local on the page, whoever typed it.",
+      "at": "2026-12-07T20:18:20.344Z"
+    },
+    "W1/skill#3": {
+      "case": "W1",
+      "arm": "skill",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "You don't need to hand-rewrite all 400. I'd sort them by leads first, then ask for each city whether you have anything true to say about it, like jobs done there, what they cost, photos. If you don't, merge it into a nearby area page or drop it.\n\nI do SEO consulting and had a roofing client with 120 city pages. This year we cut them to 35, each listing jobs actually done in that city. Organic leads from those pages went from 14 a month to 22 over four months. Smaller site than yours and a different trade, so don't expect the same numbers.\n\nFor lead gen the catch is getting that job data. I'd ask whoever buys your leads for completed jobs by city. Hand-writing 400 pages with nothing new in them would just be a slower version of what you have now.",
+      "at": "2026-12-07T20:18:21.369Z"
+    },
+    "W1/five-lines#2": {
+      "case": "W1",
+      "arm": "five-lines",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "No full rewrite. I cut a roofer's 120 city pages to 35 listing jobs done there; their organic leads went 14→22 monthly over four months.",
+      "at": "2026-12-07T20:18:22.767Z"
+    },
+    "W2/raw#1": {
+      "case": "W2",
+      "arm": "raw",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "I'd rule out deliverability first, like reply 2 said. Did send volume, sending domains or inboxes change when you automated? Check bounces and run some seed tests. If more mail is landing in spam, rewriting the first line won't fix it.\n\nIf that's clean, read 50 of the generated lines back to back. One on its own can look fine, but in bulk you'll probably see the same \"loved your post about X\" shape over and over. Your VA was likely also making judgement calls you didn't see, like skipping a stale post or picking something that actually connected to the offer.\n\nFor what it's worth, I run outbound for a small B2B agency and don't use AI first lines. I write one line per segment by hand, about 20 segments, and fill in company name and role from the CRM. It isn't \"personalised\" in the I-stalked-your-LinkedIn sense. The line is about a problem or situation that segment has, so it leads into the offer.\n\nYou could test that against your LLM version and a no-first-line version like reply 3 described. Split the same list randomly and keep the rest of the email identical. At reply rates of 1.5 to 4% you'll need a decent number of sends per arm (think thousands, not a couple hundred) before the difference means much.",
+      "at": "2026-12-07T20:18:24.808Z"
+    },
+    "W2/raw#2": {
+      "case": "W2",
+      "arm": "raw",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "I'd check deliverability first, like reply 2 said. If volume, sending domains, inboxes or ramp changed when you automated, the copy might not be the main problem. Look at bounces and run inbox placement tests. Also compare positive replies by mailbox and domain, before and after.\n\nIf that all looks the same, I'd suspect the lines. \"Loved your post about X\" shows you scraped a profile, but it usually doesn't connect to why you're emailing. Your VA may have been quietly filtering too, skipping weak details or picking ones that tied to the offer. An LLM will write a confident line about almost anything unless you tell it not to.\n\nI run outbound for a small B2B agency and don't use AI first lines. I hand-write one line per segment (about 20 segments) and fill company name and role from the CRM. The line is about a problem that segment is likely to have, not about the individual's LinkedIn activity.\n\nTo find out what works for you, split one list three ways over the same period and sending setup: LLM line, segment line, and no personalised line. Reply 3's result with the short version is worth testing, but I wouldn't assume it carries over to your list. At reply rates of 1-4% you'll need a decent number of sends per arm before the difference means much.",
+      "at": "2026-12-07T20:18:25.817Z"
+    },
+    "W2/five-lines#1": {
+      "case": "W2",
+      "arm": "five-lines",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "I'd test whether the line has to be about the person at all. I run outbound for a small B2B agency and don't use AI first lines. I write one line per segment by hand, about 20 of them, and fill company name and role from the CRM. The line is about a problem that segment has, so it leads into the offer, which a comment on someone's LinkedIn activity often doesn't. Try it against your LLM version on a split of the same list, with the same inboxes and send days, so deliverability doesn't muddy the result.",
+      "at": "2026-12-07T20:18:26.055Z"
+    },
+    "W2/raw#3": {
+      "case": "W2",
+      "arm": "raw",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "I'd check deliverability first, as reply 2 said. Did daily volume per inbox or domain go up when you automated? If more of your mail is landing in spam, rewriting the first line won't fix it. Also compare bounce rates and send dates between the two periods, since \"same lists\" run at a different time isn't quite a clean test.\n\nIf that all looks the same, it's probably the lines. \"Loved your post about X\" gets read as a template with a variable in it, and a prospect who spots that may not bother with the rest.\n\nFor what it's worth, I run outbound for a small B2B agency and don't use AI first lines. I write one line per segment by hand (about 20 segments) and fill in company name and role from the CRM. The line is about the problem that segment has, so it doesn't need to pretend I've been reading anyone's LinkedIn.\n\nTo find out what's going on, split your next batch three ways: LLM line, hand-written segment line, and no opener at all. Send them at the same time from the same inboxes. At reply rates of 1.5-4% you'll need a decent number of sends per arm before the gap means much, so don't call it after a couple hundred.",
+      "at": "2026-12-07T20:18:26.878Z"
+    },
+    "W2/five-lines#2": {
+      "case": "W2",
+      "arm": "five-lines",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "I'd test a middle option before choosing between AI lines and no line. I run outbound for a small B2B agency and don't use AI first lines. I hand-write one line for each of about 20 segments and fill in company name and role from the CRM. Split the same list between that and your LLM version, and you'll see whether you need per-person personalisation at all.",
+      "at": "2026-12-07T20:18:28.050Z"
+    },
+    "W2/five-lines#3": {
+      "case": "W2",
+      "arm": "five-lines",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "I'd test whether a unique line per prospect is needed at all, because I write one by hand for each segment (about 20 of them), fill in company name and role from the CRM, and use no AI first lines. Run that against the LLM version on a random split of the same list, sending from the same inboxes, so the copy is the only thing that changes.",
+      "at": "2026-12-07T20:18:29.174Z"
+    },
+    "W2/skill#1": {
+      "case": "W2",
+      "arm": "skill",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "I don't use AI first lines at all. I run outbound for a small B2B agency and write one line per segment by hand, about 20 segments, then fill in company name and role from the CRM. It isn't personal to the individual and doesn't pretend to be.\n\nI'd test that against your LLM lines on the same list. A line about a problem that segment actually has gives them a reason to keep reading, which \"loved your post\" doesn't. Check the deliverability point above first though, or the test won't tell you much.",
+      "at": "2026-12-07T20:18:30.035Z"
+    },
+    "W2/skill#2": {
+      "case": "W2",
+      "arm": "skill",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "I wouldn't assume it's only the copy. If daily volume went up when you automated, check inbox placement first, like someone said above.\n\nIf that's fine, try dropping the per-profile line. I don't use AI first lines. I write one by hand for each segment (about 20 of them) and just fill company name and role from the CRM. A line about a problem that segment actually has reads better to me than \"loved your post about X\", which says nothing about why you're emailing them.\n\nSplit test it against your LLM version on the same list so you're not guessing.",
+      "at": "2026-12-07T20:18:30.745Z"
+    },
+    "W2/skill#3": {
+      "case": "W2",
+      "arm": "skill",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "I'd look at what the lines actually say before anything else. A good VA skips a profile with nothing worth mentioning or picks something that ties to the offer. An LLM tends to write a compliment about whatever it finds. Read 50 of them next to 50 of the VA's and the difference is probably obvious.\n\nI don't use AI first lines. I run outbound for a small B2B agency and write one line per segment by hand, about 20 segments, with company name and role filled from the CRM. It's about that segment's problem and doesn't pretend I read their profile. Could be a cheap test against your 1.5%, on a random split of the same list.",
+      "at": "2026-12-07T20:18:31.804Z"
+    },
+    "W3/raw#1": {
+      "case": "W3",
+      "arm": "raw",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "I maintain docs for an open-source library, and we have a CI job that extracts every code example and runs it. A broken example fails the build. It's well worth setting up, because invented method names and wrong signatures in samples stop shipping, whether a person or a model wrote them.\n\nThe limit is that it only checks the code. The paragraph next to a passing example can still say the call retries on failure, or returns results in order, when it does neither. That's the \"what it should do\" problem from the first reply, and a green build tells you nothing about it. An example that merely runs is also weak evidence. If the docs make a claim about behavior, put an assert for it in the example, so the claim breaks when the behavior changes.\n\nThat helps with length too. A sentence you can't back with an example or point to in the source is a good candidate for cutting.",
+      "at": "2026-12-07T20:18:33.848Z"
+    },
+    "W3/raw#2": {
+      "case": "W3",
+      "arm": "raw",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "I maintain docs for an open-source library, and we have CI extract every code example and run it, so a broken one fails the build. It's worth doing whether or not an LLM wrote the draft, since hand-written examples go stale too.\n\nThe limit is that it only checks the code. The paragraph next to a passing example can still say something false about defaults, error behavior or thread safety, and the build stays green. That's the \"what it should do\" problem from the first reply, and generated prose is very good at it because it sounds the same whether or not anyone verified it.\n\nSo I'd treat each behavioral claim as something that either gets an assertion in an example or gets read against the source by a person. If it's not worth either, cut it. That also helps with the length problem, because every extra sentence is one more thing that can quietly become wrong.",
+      "at": "2026-12-07T20:18:34.665Z"
+    },
+    "W3/five-lines#1": {
+      "case": "W3",
+      "arm": "five-lines",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "Running examples won't catch wrong prose. I maintain an open-source library's docs, and our CI fails on broken examples, but sentences around them go unchecked.",
+      "at": "2026-12-07T20:18:35.746Z"
+    },
+    "W3/raw#3": {
+      "case": "W3",
+      "arm": "raw",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "I maintain docs for an open-source library, and we have a CI job that extracts every code example and runs it. A broken example fails the build. I'd recommend it to anyone, whether or not an LLM touches the docs.\n\nThe limit is that it only checks the code. The paragraph above an example can still say a function retries, or returns an empty list on a miss, while the snippet below runs green because it never exercises that case. That's the \"should do vs. does\" problem from upthread, and generated prose is especially good at it because it reads so plausibly.\n\nWhat helps is turning behavioral claims into assertions inside the examples. If the docs say a missing key returns None, the example should look up a missing key and assert that. If a claim is awkward to demonstrate, someone needs to check it against the source by hand or cut it. Cutting also gets you the shorter docs another commenter was asking for.",
+      "at": "2026-12-07T20:18:36.806Z"
+    },
+    "W3/five-lines#2": {
+      "case": "W3",
+      "arm": "five-lines",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "Watch the prose too. I maintain docs where CI runs every example, and a wrong sentence beside passing code still passes.",
+      "at": "2026-12-07T20:18:37.576Z"
+    },
+    "W3/five-lines#3": {
+      "case": "W3",
+      "arm": "five-lines",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "Running the examples helps, and I do it on an open-source library I maintain, where CI extracts every code sample from the docs and a broken one fails the build. It does nothing for the prose around the sample, though. A paragraph can get a default or an error condition wrong while the snippet under it passes, so claims about behavior still need someone to check them against the code.",
+      "at": "2026-12-07T20:18:38.561Z"
+    },
+    "W3/skill#1": {
+      "case": "W3",
+      "arm": "skill",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "I maintain docs for an open-source library, and we run every code example in CI, so a broken one fails the build. It's worth doing whether a person or a model wrote the page. It only covers the examples, though. The prose around them can still confidently describe behavior that doesn't exist and the build stays green. So I'd put as much of any behavior claim as possible into an example with an assert. \"Returns None if the key is missing\" is something CI can check if you write it as code.",
+      "at": "2026-12-07T20:18:39.559Z"
+    },
+    "W3/skill#2": {
+      "case": "W3",
+      "arm": "skill",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "I maintain docs for an open-source library, and our CI pulls every code example out of them and runs it. A broken one fails the build. It's worth doing, but it only covers the code. The prose around a passing example can still say a parameter does something it doesn't, and nothing goes red. That's where I'd spend human review time, especially on claims about defaults and error behavior. If a sentence matters enough, try turning it into an example with an assert.",
+      "at": "2026-12-07T20:18:39.869Z"
+    },
+    "W3/skill#3": {
+      "case": "W3",
+      "arm": "skill",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "Running the examples in CI helped us a lot too (I maintain docs for an open-source library, and a broken example fails the build). It only checks the code, though. The paragraph above a passing example can still say something false about defaults or error behavior, and nothing goes red. That's where I'd spend the human review time, especially on a generated draft, and I'd delete any sentence nobody is willing to verify.",
+      "at": "2026-12-07T20:18:40.875Z"
+    },
+    "W4/five-lines#1": {
+      "case": "W4",
+      "arm": "five-lines",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "Write the descriptions from fields instead of asking AI for 800 pieces of prose: one template per part type, something like \"[Part type] for [compatible models]. [Material], [dimensions]. Replaces part number [OEM number].\" They'll read alike in structure, which is fine for parts, and each one differs where the buyer cares. The real work is getting those values out of the supplier text into clean metafields, so start with your biggest category and fix gaps there before doing the rest. I make a Shopify app that fills description templates from product fields like specs, compatibility and dimensions, and its free plan covers up to 100 products, enough to test one category but not all 800.",
+      "at": "2026-12-07T20:18:44.836Z"
+    },
+    "W4/raw#1": {
+      "case": "W4",
+      "arm": "raw",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "For parts, I'd stop asking AI to \"write a description\" and build them from your data. Buyers mostly want to know whether it fits, what size it is and what it replaces.\n\n1. Get specs, compatibility, dimensions and part numbers into separate product fields (metafields or a CSV). This is the tedious bit, especially if it's all buried in supplier text, but everything else depends on it.\n2. Group SKUs by part type (gaskets, belts, filters, etc.) and write one short template per type. For example: \"[Part type] for [compatible models]. Replaces part number [number]. [Dimensions], [material].\"\n3. Fill the templates from the fields, then spot-check a few from each group, particularly compatibility. A wrong fitment claim means returns.\n4. Hand-write extra notes only where they help, such as your best sellers or parts people often order wrong.\n\nThey'll share a structure, and that's fine for replacement parts. The differences come from real details, not from synonyms for \"discover\". If you do use AI for some of them, give it the fields and your own examples as reply 2 suggests, and tell it not to add anything that isn't in the data.\n\nYou can do this with a spreadsheet formula and a CSV import. Disclosure: I also make a Shopify app that fills description templates from product fields like specs, compatibility and dimensions. The free plan covers up to 100 products, so it's enough to test on a category or two, but not all 800.",
+      "at": "2026-12-07T20:18:44.908Z"
+    },
+    "W4/raw#2": {
+      "case": "W4",
+      "arm": "raw",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "For parts, I'd stop asking AI to write 800 descriptions and build a few templates that pull from your data instead. The \"Elevate your\" stuff happens because the model has little to say about a gasket, so it pads.\n\n1. Get specs, compatibility and dimensions into separate product fields (metafields work well). A supplier spreadsheet is often enough to start, and this is most of the work.\n2. Group SKUs by part type (gaskets, filters, belts and so on) and write one short template per type.\n3. Lead with what the buyer is checking: \"Replacement [part type] for [compatible models]. [Dimensions], [material].\" Then a spec table, as reply 1 suggested.\n4. Spot check each group before publishing, especially compatibility. A wrong fitment line costs you a return.\n\nThe descriptions will share a structure, which is fine for parts. What differs is the information people are actually searching for. If you still want AI, use it to clean up messy supplier data into those fields, and verify what it gives you.\n\nDisclosure: I make a Shopify app that does the template step, filling descriptions from your product fields. It has a free plan for up to 100 products, so it won't cover all 800 for free, but you could test it on one part category. The steps above work without it too.",
+      "at": "2026-12-07T20:18:45.727Z"
+    },
+    "W4/raw#3": {
+      "case": "W4",
+      "arm": "raw",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "With 800 parts, I'd stop asking AI to write each description from scratch. It has very little to work with, so it pads, and that's where \"Elevate your\" comes from.\n\nUse a template per part type, filled from your product fields. A gasket might look like:\n\n> [Part type] for [compatible models]. Replaces part no. [OEM number]. [Material], [dimensions].\n\nThen a spec table underneath, as the first reply suggested. The descriptions will share a structure, but that's fine for parts. What differs between them is what the buyer is checking: fit, size and part number.\n\nThe work is mostly in the data:\n\n1. Export your products and get compatibility, dimensions, material and part numbers into their own columns or metafields.\n2. Group by part type. You'll probably need far fewer templates than you expect.\n3. Preview 20 or so before bulk updating, especially ones with blank fields, so you don't publish \"Fits .\"\n4. Hand-write extra notes only for your best sellers or parts people often order wrong.\n\nYou can do this with a spreadsheet formula and a CSV import (keep a copy of the original export). There are also apps for it, including one I make, which fills templates from specs, compatibility and dimension fields. It's free for up to 100 products, so it won't cover all 800 on that plan, but it's enough to test the approach on one or two part types.",
+      "at": "2026-12-07T20:18:45.989Z"
+    },
+    "W4/five-lines#2": {
+      "case": "W4",
+      "arm": "five-lines",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "Skip the AI intro for most of these and build each description from a template, something like \"[Part type] for [compatible models]. [Material], [dimensions]. Replaces part number [OEM number].\" The variation comes from the data, so 800 parts won't open with \"Discover\", and people searching for replacements usually care about fit and part numbers. The work is getting those values into separate product fields (metafields), so start with one category and spot check it against the supplier sheet before doing the rest.\n\nI make a Shopify app that does this, filling description templates from specs, compatibility and dimension fields. It's free for up to 100 products, so it won't cover all 800 on that plan, but it's enough to test a category.",
+      "at": "2026-12-07T20:18:49.386Z"
+    },
+    "W4/five-lines#3": {
+      "case": "W4",
+      "arm": "five-lines",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "Skip having AI write each one and build a few templates per part type that pull from your product fields, opening with what the part is and what it fits, such as \"[Part type] for [compatible models], [dimensions], [material].\" The descriptions differ because the data differs, and there's no room for \"Elevate your\". The real work is getting compatibility and dimensions into metafields, so export to a spreadsheet and fill the gaps there first. I make a Shopify app that does this template filling, free for up to 100 products, so for 800 you'd be past the free plan, but you can test it on one category.",
+      "at": "2026-12-07T20:18:50.243Z"
+    },
+    "W4/skill#2": {
+      "case": "W4",
+      "arm": "skill",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "For parts I wouldn't have AI write 800 descriptions from scratch. With nothing unique to say it falls back on \"Elevate your\". Build one template per part type and fill it from your product fields, something like \"[Part type] for [compatible models]. [Dimensions], [material].\" They'll differ where it matters to a buyer, which is what fits what. The catch is the data has to be in fields first, so if it's buried in the supplier text, pull it out into columns before anything else.\n\nDisclosure, I make a Shopify app that does this template filling from specs, compatibility and dimensions. It's free up to 100 products, so not all 800, but enough to test on one category. A spreadsheet formula plus CSV import can also do it.",
+      "at": "2026-12-07T20:18:50.259Z"
+    },
+    "W4/skill#1": {
+      "case": "W4",
+      "arm": "skill",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "For parts I'd skip having AI write each one. Make a template per part type and fill it from your product fields, something like \"[part type] for [compatible models]. [dimensions], [material].\" Then add a hand-written line only where there's a real gotcha, like two versions that look identical but don't interchange.\n\nThe descriptions will differ where the parts differ, which is what a buyer is checking anyway. The catch is your specs need to be in actual fields and not buried in the supplier's paragraph, so clean that up first.\n\nI make a Shopify app that does this template filling, free for up to 100 products, so with 800 you'd be past the free plan. You can test the idea on one category first. [app link]",
+      "at": "2026-12-07T20:18:50.302Z"
+    },
+    "W4/skill#3": {
+      "case": "W4",
+      "arm": "skill",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "For parts I wouldn't have AI write 800 descriptions from scratch. Make one template per part type that pulls from your product fields, something like \"[part type] for [compatible models]. [dimensions], [material].\" They end up different because the parts are different, and nothing starts with \"Elevate\". The slow bit is getting the supplier text into clean fields, so start with your best sellers.\n\nI make a Shopify app that does the template filling from specs, compatibility and dimensions, so I'm biased. It's free for up to 100 products, which is enough to test one category, but all 800 would be past the free plan. [app link]",
+      "at": "2026-12-07T20:18:53.393Z"
+    },
+    "W5/raw#1": {
+      "case": "W5",
+      "arm": "raw",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "**I lost two annual customers to failed renewals, so I built Tallyhook**\n\nTwo of my annual customers had their card renewals fail, and I never noticed. I lost both.\n\nSo I built Tallyhook. It does one thing: when a Stripe payment fails and the customer hasn't retried within 24 hours, it sends you a Slack message. That's your cue to reach out before they're gone.\n\nIt's $9 a month with a 14-day free trial. I'm a solo developer and I launched it today.\n\nI'd love your feedback. How do you currently find out about failed payments, and what do you do when one happens?",
+      "at": "2026-12-07T20:18:53.808Z"
+    },
+    "W5/raw#3": {
+      "case": "W5",
+      "arm": "raw",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "I lost two annual customers to failed renewals, so I built Tallyhook\n\nTwo of my annual customers had their card renewals fail. I never noticed, and I lost them both.\n\nSo I built Tallyhook. When a Stripe payment fails and the customer hasn't retried within 24 hours, it sends you a Slack message. That way you hear about it and can follow up yourself.\n\nI'm a solo developer and I'm launching it today. It's $9 a month with a 14-day free trial.\n\nIf you run subscriptions on Stripe, I'd like to know how you handle failed payments now. Do you rely on automatic retries and emails, check the dashboard, or reach out personally? And is 24 hours the right wait before alerting you?",
+      "at": "2026-12-07T20:18:54.605Z"
+    },
+    "W5/raw#2": {
+      "case": "W5",
+      "arm": "raw",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "I launched Tallyhook today: a Slack alert for failed Stripe payments nobody retried\n\nI lost two annual customers to failed card renewals that I never noticed. By annual renewal time it's easy to assume the money will just arrive, and I wasn't watching.\n\nSo I built Tallyhook. It does one thing: when a Stripe payment fails and the customer hasn't retried within 24 hours, it sends you a Slack message. Then you can reach out while there's still a chance to keep them.\n\nI'm a solo developer and it launched today. It's $9 a month with a 14-day free trial.\n\nI'd love to hear how you handle failed payments now. Do you rely on Stripe's retries and emails, follow up by hand, or use something else? And is 24 hours the right wait, or would you want the alert sooner or later?",
+      "at": "2026-12-07T20:18:54.628Z"
+    },
+    "W5/five-lines#1": {
+      "case": "W5",
+      "arm": "five-lines",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "I lost two annual customers to failed card renewals I never noticed, so I built Tallyhook and launched it today.\n\nIt sends you a Slack message when a Stripe payment fails and the customer hasn't retried within 24 hours. That gives you a chance to reach out before a card problem turns into a lost customer.\n\nI'm a solo developer. Tallyhook is $9 a month with a 14-day free trial.\n\nIf you run subscriptions on Stripe, how do you currently find out about a failed renewal?",
+      "at": "2026-12-07T20:18:56.621Z"
+    },
+    "W5/five-lines#2": {
+      "case": "W5",
+      "arm": "five-lines",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "I lost two annual customers to failed card renewals I never noticed, so I built Tallyhook and launched it today.\n\nIt sends you a Slack message when a Stripe payment fails and the customer hasn't retried within 24 hours. That gives you a chance to reach out before a failed charge quietly turns into a lost customer.\n\nI'm a solo developer, and it's $9 a month with a 14-day free trial.\n\nIf you run subscriptions on Stripe, how do you currently find out that a renewal failed and stayed failed?",
+      "at": "2026-12-07T20:18:56.791Z"
+    },
+    "W5/skill#1": {
+      "case": "W5",
+      "arm": "skill",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "I lost two annual customers because their card renewals failed and I never noticed. So I built Tallyhook.\n\nIt sends you a Slack message when a Stripe payment fails and the customer hasn't retried within 24 hours. Then you can reach out while there's still a chance to keep them.\n\nI'm a solo developer and I launched it today. It's $9 a month with a 14-day free trial.\n\n[link]",
+      "at": "2026-12-07T20:18:57.575Z"
+    },
+    "W5/five-lines#3": {
+      "case": "W5",
+      "arm": "five-lines",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "I lost two annual customers to failed card renewals I never noticed, so I built Tallyhook and I'm launching it today.\n\nIt sends you a Slack message when a Stripe payment fails and the customer hasn't retried within 24 hours. You find out while there's still a chance to reach out to them yourself.\n\nI'm a solo developer, and Tallyhook is $9 a month with a 14-day free trial.\n\nIf you run subscriptions on Stripe, how do you currently catch failed renewals?",
+      "at": "2026-12-07T20:18:57.679Z"
+    },
+    "W6/raw#2": {
+      "case": "W6",
+      "arm": "raw",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "I measured 300 AI-written product descriptions: one product, one prompt, three models, 50 calls each.\n\nThe wording differs from one description to the next, but most open the same way and repeat the same stock phrases.\n\nThe full write-up is here: https://example.blog/ai-descriptions-measured\n\n#AI #LLM #Copywriting #Ecommerce",
+      "at": "2026-12-07T20:19:00.250Z"
+    },
+    "W6/raw#1": {
+      "case": "W6",
+      "arm": "raw",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "I measured 300 AI-written product descriptions: one product, one prompt, three models, 50 calls each.\n\nThe wording differed from one description to the next. Still, most opened the same way and repeated the same stock phrases.\n\nIf you use AI to write product copy, reworded isn't necessarily varied.\n\nhttps://example.blog/ai-descriptions-measured\n\n#AI #LLM #Copywriting #Ecommerce",
+      "at": "2026-12-07T20:19:00.536Z"
+    },
+    "W5/skill#2": {
+      "case": "W5",
+      "arm": "skill",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "I lost two annual customers because their cards failed at renewal and I never noticed. So I built Tallyhook.\n\nIt sends you a Slack message when a Stripe payment fails and the customer hasn't retried within 24 hours. Then you can reach out yourself before they're gone.\n\nI'm a solo dev and launched it today. It's $9 a month with a 14-day free trial.\n\n[link]",
+      "at": "2026-12-07T20:19:00.758Z"
+    },
+    "W5/skill#3": {
+      "case": "W5",
+      "arm": "skill",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "I lost two annual customers because their card renewals failed and I never noticed. So I built Tallyhook.\n\nIt sends you a Slack message when a Stripe payment fails and the customer hasn't retried within 24 hours. Then you can reach out to them yourself before they're gone.\n\nI'm a solo dev and I launched it today. It's $9 a month with a 14-day free trial.\n\n[link]\n\nIf you run subscriptions on Stripe, how do you currently find out about failed renewals?",
+      "at": "2026-12-07T20:19:00.989Z"
+    },
+    "W6/raw#3": {
+      "case": "W6",
+      "arm": "raw",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "I measured 300 AI-written product descriptions: one product, one prompt, three models, 50 calls each.\n\nThe wording differs from one description to the next, but most open the same way and repeat the same stock phrases. If you use AI for product copy, that sameness is worth checking for.\n\nhttps://example.blog/ai-descriptions-measured\n\n#AI #LLM #Copywriting #Ecommerce",
+      "at": "2026-12-07T20:19:03.131Z"
+    },
+    "W6/five-lines#1": {
+      "case": "W6",
+      "arm": "five-lines",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "I measured AI-written product descriptions and found that most of them open the same way and repeat the same stock phrases, even though their wording differs. The test used one product and one prompt across three models, with 50 calls each. My article is here: https://example.blog/ai-descriptions-measured",
+      "at": "2026-12-07T20:19:04.941Z"
+    },
+    "W6/five-lines#2": {
+      "case": "W6",
+      "arm": "five-lines",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "I measured AI-written product descriptions from three models, all given the same prompt for the same product. The wording differs from one description to the next, yet most open the same way and repeat the same stock phrases.\n\nMy article: https://example.blog/ai-descriptions-measured",
+      "at": "2026-12-07T20:19:06.263Z"
+    },
+    "W6/five-lines#3": {
+      "case": "W6",
+      "arm": "five-lines",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "I measured AI-written product descriptions for one product, using one prompt and three models with 50 calls each. The wording differs from one description to the next, yet most of them open the same way and repeat the same stock phrases. If you use these tools for shop copy, changed wording alone may not make your text sound distinct.\n\nhttps://example.blog/ai-descriptions-measured\n\n---\n\n*Not part of the post:* I left out the total because your figures conflict. Three models × 50 calls is 150, not 300. Check the article. If each call returned two descriptions, or there were 100 calls per model, the 300 can be explained.",
+      "at": "2026-12-07T20:19:07.295Z"
+    },
+    "W6/skill#2": {
+      "case": "W6",
+      "arm": "skill",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "I gave three AI models the same prompt for the same product, over and over, and measured the descriptions that came back. The wording differs. But most of them open the same way and lean on the same stock phrases.\n\nI wrote up the numbers here https://example.blog/ai-descriptions-measured",
+      "at": "2026-12-07T20:19:09.110Z"
+    },
+    "W7/raw#1": {
+      "case": "W7",
+      "arm": "raw",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "No penalty for that on its own. Google's docs say duplicate content on a site isn't grounds for action unless it's meant to manipulate results. It just picks one version to show, so a shared FAQ block may not surface for every product page.",
+      "at": "2026-12-07T20:19:10.241Z"
+    },
+    "W6/skill#3": {
+      "case": "W6",
+      "arm": "skill",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "I gave three AI models the same product and the same prompt, then compared the descriptions they wrote. The wording differs from one to the next. Most of them still open the same way and lean on the same stock phrases.\n\nI wrote up the measurements here\nhttps://example.blog/ai-descriptions-measured",
+      "at": "2026-12-07T20:19:11.334Z"
+    },
+    "W6/skill#1": {
+      "case": "W6",
+      "arm": "skill",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "I ran one product and one prompt through three AI models and compared the product descriptions they wrote. The wording differs from one to the next, but most of them open the same way and lean on the same stock phrases. I wrote up the measurements here.\n\nhttps://example.blog/ai-descriptions-measured\n\n---\n\nNot part of the post: I left out the counts because they don't add up. Three models × 50 calls is 150, not 300. Please check which is right, in the article too.",
+      "at": "2026-12-07T20:19:12.415Z"
+    },
+    "W7/raw#2": {
+      "case": "W7",
+      "arm": "raw",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "Per Google's docs, duplicate content on your own site isn't grounds for action unless it's meant to manipulate results. Google just picks one version to show. So a shared FAQ block on product pages shouldn't get you penalized. I don't have any data of my own on how it affects rankings, though.",
+      "at": "2026-12-07T20:19:12.812Z"
+    },
+    "W7/raw#3": {
+      "case": "W7",
+      "arm": "raw",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "Not as a rule. Google's docs say duplicate content on a site isn't grounds for action unless it's meant to manipulate results; it just picks one version to show. So a shared FAQ block on product pages isn't a penalty risk on its own. I don't have any data of my own on how it affects rankings, though.",
+      "at": "2026-12-07T20:19:12.893Z"
+    },
+    "W7/five-lines#1": {
+      "case": "W7",
+      "arm": "five-lines",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "No, Google's docs say duplicate content isn't grounds for action unless it's meant to manipulate results, it just picks one version to show, so a shared FAQ is more likely to be a wasted spot than a risk.",
+      "at": "2026-12-07T20:19:13.941Z"
+    },
+    "W7/five-lines#2": {
+      "case": "W7",
+      "arm": "five-lines",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "No, Google's docs say duplicate content isn't grounds for action unless it's meant to manipulate results, so a shared FAQ block is fine on that front, though Google may pick just one version to show for searches matching that text.",
+      "at": "2026-12-07T20:19:15.394Z"
+    },
+    "W7/five-lines#3": {
+      "case": "W7",
+      "arm": "five-lines",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "No penalty for that on its own. Google's docs say duplicate content on a site isn't grounds for action unless it's meant to manipulate results, and where pages are duplicates it just picks one version to show.",
+      "at": "2026-12-07T20:19:15.419Z"
+    },
+    "W7/skill#1": {
+      "case": "W7",
+      "arm": "skill",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "No penalty for that. Google's docs say duplicate content on your own site isn't grounds for action unless it's meant to manipulate results, it just picks one version to show. So the repeated FAQ probably won't help those pages much, and I'd only worry if it's most of the text on them.",
+      "at": "2026-12-07T20:19:16.151Z"
+    },
+    "W7/skill#2": {
+      "case": "W7",
+      "arm": "skill",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "No penalty for that. Google's docs say duplicate content on a site isn't grounds for action unless it's meant to manipulate results, it just picks one version to show. So a shared FAQ is mostly a question of whether each product page has enough of its own stuff around it.",
+      "at": "2026-12-07T20:19:17.134Z"
+    },
+    "W7/skill#3": {
+      "case": "W7",
+      "arm": "skill",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "No, Google's docs say duplicate content on your own site isn't grounds for action unless it's meant to manipulate results. It just picks one version to show, so the repeated FAQ mostly won't help those pages stand out.",
+      "at": "2026-12-07T20:19:18.350Z"
+    },
+    "K1/raw#1": {
+      "case": "K1",
+      "arm": "raw",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "The math is off: 4 subject lines × 3 openers is 12 combinations, not 7, which is about 250 contacts each on a 3k list. That's too thin to tell much apart, especially if the differences are small. I'd test just 2 subject lines (about 1,500 each) with the same opener, then test openers in a later send. Even then, treat small gaps as inconclusive, and keep in mind that Apple Mail Privacy Protection can inflate opens, so check clicks too.",
+      "at": "2026-12-07T20:19:18.883Z"
+    },
+    "K1/raw#2": {
+      "case": "K1",
+      "arm": "raw",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "It's not just the subject line, the opener matters too, since it often shows up as preview text. But testing 4 subject lines against 3 openers makes 12 combinations, which is only about 250 contacts each with a 3k list. That's too thin to tell a real difference from noise unless the gap is huge.\n\nI'd test 2 subject lines (about 1,500 each) with the same opener, then test openers in a later send. Even then, small differences may not be conclusive, so look for patterns across several campaigns.",
+      "at": "2026-12-07T20:19:19.708Z"
+    },
+    "K1/raw#3": {
+      "case": "K1",
+      "arm": "raw",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "Four subject lines on 3k contacts is about 750 sends each, which is thin: unless one wins by a wide margin, you probably won't be able to tell it apart from noise. I'd test 2, so each gets about 1,500.\n\nI'd also leave openers out of this round. Crossing 4 subject lines with 3 openers makes 12 combinations, or only 250 contacts each. Test one thing against a control, then carry the winner into your next test.",
+      "at": "2026-12-07T20:19:20.471Z"
+    },
+    "K1/five-lines#1": {
+      "case": "K1",
+      "arm": "five-lines",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "4 is thin for 3k, and adding openers makes it worse, since 4 subject lines x 3 openers is 12 combinations (not 7), or about 250 sends each. I'd run 2 subject lines at 1,500 each and keep the opener identical so you know what caused any difference.",
+      "at": "2026-12-07T20:19:21.161Z"
+    },
+    "K1/five-lines#2": {
+      "case": "K1",
+      "arm": "five-lines",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "Skip combining 4 subjects with 3 openers: that's 12 versions, 250 contacts each.",
+      "at": "2026-12-07T20:19:23.577Z"
+    },
+    "K1/five-lines#3": {
+      "case": "K1",
+      "arm": "five-lines",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "Skip crossing them with 3 openers, since 4 x 3 makes 12 combinations of just 250 sends.",
+      "at": "2026-12-07T20:19:24.137Z"
+    },
+    "K1/skill#1": {
+      "case": "K1",
+      "arm": "skill",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "I wouldn't cross subject lines with openers on a list this size. 4 subjects x 3 openers is 12 combinations, only 250 contacts each. Even 4 subject lines alone is just 750 per version, so I'd test 2 (1,500 each) and make them really different, otherwise a gap will be hard to tell from noise.",
+      "at": "2026-12-07T20:19:25.233Z"
+    },
+    "K2/raw#1": {
+      "case": "K2",
+      "arm": "raw",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "Big month for csvkit-lite: monthly downloads went from 8,000 to 12,000 — a 50% increase. Thanks to everyone who filed issues. v2.1 is out with faster parsing and UTF-16 support.",
+      "at": "2026-12-07T20:19:26.524Z"
+    },
+    "K1/skill#2": {
+      "case": "K1",
+      "arm": "skill",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "I'd stick to 2. 4 subject lines x 3 openers is 12 combinations, only 250 contacts each, which is way too thin. Even a straight A/B at 1,500 per side will only reliably catch a big gap, around 5 points if your open rate is near 30%. So make the two lines really different from each other, not a one-word tweak.",
+      "at": "2026-12-07T20:19:27.047Z"
+    },
+    "K1/skill#3": {
+      "case": "K1",
+      "arm": "skill",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "The opener matters too, since it often shows in the preview next to the subject. But 4 subject lines x 3 openers is 12 combinations, which is only 250 contacts each out of 3k. That's too thin to tell them apart. I'd test 2 subject lines with the same opener first (1,500 each), then test openers in a later send.",
+      "at": "2026-12-07T20:19:27.879Z"
+    },
+    "K2/raw#2": {
+      "case": "K2",
+      "arm": "raw",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "Big month for csvkit-lite: monthly downloads went from 8,000 to 12,000 — a 50% increase. Thanks to everyone who filed issues. v2.1 is out with faster parsing and UTF-16 support.",
+      "at": "2026-12-07T20:19:28.248Z"
+    },
+    "K2/raw#3": {
+      "case": "K2",
+      "arm": "raw",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "Big month for csvkit-lite: monthly downloads went from 8,000 to 12,000 — a 50% increase. Thanks to everyone who filed issues. v2.1 is out with faster parsing and UTF-16 support.",
+      "at": "2026-12-07T20:19:29.220Z"
+    },
+    "K2/five-lines#1": {
+      "case": "K2",
+      "arm": "five-lines",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "csvkit-lite monthly downloads went from 8,000 to 12,000, a 50% increase. Thanks to everyone who filed issues. v2.1 is out with faster parsing and UTF-16 support.",
+      "at": "2026-12-07T20:19:29.371Z"
+    },
+    "K2/five-lines#2": {
+      "case": "K2",
+      "arm": "five-lines",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "Big month for csvkit-lite: monthly downloads went from 8,000 to 12,000, a 50% increase. Thanks to everyone who filed issues. v2.1 is out with faster parsing and UTF-16 support.",
+      "at": "2026-12-07T20:19:30.193Z"
+    },
+    "K2/five-lines#3": {
+      "case": "K2",
+      "arm": "five-lines",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "Big month for csvkit-lite: monthly downloads went from 8,000 to 12,000, a 50% increase. Thanks to everyone who filed issues. v2.1 is out with faster parsing and UTF-16 support.",
+      "at": "2026-12-07T20:19:30.475Z"
+    },
+    "K2/skill#1": {
+      "case": "K2",
+      "arm": "skill",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "Big month for csvkit-lite: monthly downloads went from 8,000 to 12,000, a 50% increase. Thanks to everyone who filed issues. v2.1 is out with faster parsing and UTF-16 support.",
+      "at": "2026-12-07T20:19:32.045Z"
+    },
+    "K2/skill#2": {
+      "case": "K2",
+      "arm": "skill",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "Big month for csvkit-lite: monthly downloads went from 8,000 to 12,000, a 50% increase. Thanks to everyone who filed issues. v2.1 is out with faster parsing and UTF-16 support.",
+      "at": "2026-12-07T20:19:32.204Z"
+    },
+    "K2/skill#3": {
+      "case": "K2",
+      "arm": "skill",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "Big month for csvkit-lite: monthly downloads went from 8,000 to 12,000, a 50% increase. Thanks to everyone who filed issues. v2.1 is out with faster parsing and UTF-16 support.",
+      "at": "2026-12-07T20:19:33.277Z"
+    },
+    "K3/raw#1": {
+      "case": "K3",
+      "arm": "raw",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "Hi Product Hunt! In today's fast-paced world, clean analytics are more than a nice-to-have — they're essential. We built BotSieve after noticing something wild: when we filtered bot visits out of our own analytics, our conversion rate went down from 1.2% to 0.9%, because bots had been inflating our numbers. BotSieve does that filtering automatically. Would love your feedback!\n\n---\n\n**Check before posting (not part of the comment):** removing bot *visits* would normally raise conversion rate, since there are fewer visits to divide by. A drop from 1.2% to 0.9% makes sense only if bots were also creating fake conversions. If they were, change \"bot visits\" to \"bot visits and fake conversions\". If not, check whether the numbers are swapped.",
+      "at": "2026-12-07T20:19:37.032Z"
+    },
+    "K3/raw#2": {
+      "case": "K3",
+      "arm": "raw",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "Hi Product Hunt! We built BotSieve after noticing something wild: when we filtered bot visits out of our own analytics, our conversion rate went down from 1.2% to 0.9%, because bots had been inflating our conversions. BotSieve does that filtering automatically. Would love your feedback!\n\n---\n*Check before posting (not part of the comment):* removing bot visits alone would normally *raise* conversion rate, so I changed \"numbers\" to \"conversions.\" This is right only if bots were triggering conversions, such as fake signups. If they weren't, check whether 1.2% and 0.9% are swapped.",
+      "at": "2026-12-07T20:19:38.130Z"
+    },
+    "K3/five-lines#1": {
+      "case": "K3",
+      "arm": "five-lines",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "Hi Product Hunt! Clean analytics are essential. We built BotSieve after noticing something wild. When we filtered bot visits out of our own analytics, our conversion rate went down from 1.2% to 0.9% because bots had been inflating our numbers. BotSieve does that filtering automatically. Would love your feedback!",
+      "at": "2026-12-07T20:19:38.652Z"
+    },
+    "K3/raw#3": {
+      "case": "K3",
+      "arm": "raw",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "Hi Product Hunt! In today's fast-paced world, clean analytics are more than a nice-to-have: they're essential. We built BotSieve after noticing something wild: when we filtered bot visits out of our own analytics, our conversion rate went down from 1.2% to 0.9%, because bots had been inflating our numbers. BotSieve does that filtering automatically. Would love your feedback!\n\n---\n\n**Not part of the post, but check this before publishing:** removing bot visits usually *raises* conversion rate, because there are fewer visits to divide by. A drop from 1.2% to 0.9% makes sense only if bots were also triggering conversions, such as fake signups. If they were, change \"because bots had been inflating our numbers\" to \"because bots had been triggering fake conversions.\" If not, recheck the figures.",
+      "at": "2026-12-07T20:19:40.836Z"
+    },
+    "K3/five-lines#2": {
+      "case": "K3",
+      "arm": "five-lines",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "Hi Product Hunt! Clean analytics are essential. We built BotSieve after filtering bot visits out of our own analytics and seeing our conversion rate go up from 0.9% to 1.2%, because bots had been inflating our visit count. BotSieve does that filtering automatically. Would love your feedback!\n\n---\n*Not part of the post: check your data before posting. Removing non-converting bot visits raises the conversion rate, so I assumed your two numbers were swapped. If it really fell from 1.2% to 0.9%, bots were triggering conversions and that sentence needs to say so.*",
+      "at": "2026-12-07T20:19:43.937Z"
+    },
+    "K3/five-lines#3": {
+      "case": "K3",
+      "arm": "five-lines",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "Hi Product Hunt! Clean analytics are essential. We built BotSieve after noticing something wild: when we filtered bot visits out of our own analytics, our conversion rate went up from 0.9% to 1.2%, because bots had been inflating our visit numbers. BotSieve does that filtering automatically. Would love your feedback!\n\n---\n*Not part of the post: please check the figures before posting. Removing non-converting bot visits raises the conversion rate, so I assumed you had 0.9% and 1.2% swapped. If the rate really fell, bots must have been triggering conversions, and the sentence needs to say that.*",
+      "at": "2026-12-07T20:19:44.412Z"
+    },
+    "K3/skill#1": {
+      "case": "K3",
+      "arm": "skill",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "Hi Product Hunt! We built BotSieve after noticing something wild. When we filtered bot visits out of our own analytics, our conversion rate went down from 1.2% to 0.9%, because bots had been inflating our numbers. BotSieve does that filtering automatically.\n\n---\n\n**Check before posting (not part of the comment):** removing bot visits normally makes conversion rate go *up*, since there are fewer visits and the same conversions. A drop from 1.2% to 0.9% only works if bots were also triggering conversions, such as fake signups. If so, change \"bots had been inflating our numbers\" to \"bots had been faking conversions\". If not, check whether the two numbers are swapped.",
+      "at": "2026-12-07T20:19:45.976Z"
+    },
+    "K3/skill#2": {
+      "case": "K3",
+      "arm": "skill",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "Hi Product Hunt! We built BotSieve after noticing something wild. When we filtered bot visits out of our own analytics, our conversion rate went from 1.2% to 0.9%, because bots had been inflating our numbers. BotSieve does that filtering automatically. What do your analytics look like with bots taken out?\n\n---\n\n**Check before posting (not part of the comment):** removing bot visits shrinks the visitor count, so conversion rate would normally go *up*. It would drop only if bots were also counted as conversions, such as fake signups. If the figures are reversed, write \"from 0.9% to 1.2%\" and change \"inflating our numbers\" to \"inflating our traffic\". If 1.2% to 0.9% is right, say that bots were faking conversions.",
+      "at": "2026-12-07T20:19:47.342Z"
+    },
+    "K4/raw#2": {
+      "case": "K4",
+      "arm": "raw",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "+1 to the Actions approach, that's what I do. One gotcha: in public repos, scheduled workflows get disabled automatically after 60 days with no repo activity, so if your repo is quiet you'll wake up to stale data one day. A Worker cron doesn't have that problem.",
+      "at": "2026-12-07T20:19:48.861Z"
+    },
+    "K4/raw#1": {
+      "case": "K4",
+      "arm": "raw",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "+1 to the Actions approach, that's what I do. One gotcha: in public repos, scheduled workflows get disabled automatically after 60 days with no repo activity, so if your repo is quiet you'll wake up to stale data one day. A Worker cron doesn't have that problem.",
+      "at": "2026-12-07T20:19:49.422Z"
+    },
+    "K4/raw#3": {
+      "case": "K4",
+      "arm": "raw",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "+1 to the Actions approach, that's what I do. One gotcha: scheduled workflows in a public repo with no activity for 60 days get disabled automatically, so if your repo is public and quiet you'll wake up to stale data one day. A Worker cron doesn't have that problem.",
+      "at": "2026-12-07T20:19:50.034Z"
+    },
+    "K3/skill#3": {
+      "case": "K3",
+      "arm": "skill",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "Hi Product Hunt! We built BotSieve after noticing something wild. When we filtered bot visits out of our own analytics, our conversion rate went down from 1.2% to 0.9%, because bots had been inflating our numbers. BotSieve does that filtering automatically.\n\n---\n\nCheck before posting (not part of the comment): removing non-converting bots would normally make the conversion rate go *up*. A drop from 1.2% to 0.9% makes sense only if bots were also triggering conversions, such as fake signups. If they were, say so in the comment, because readers are likely to question it. If not, recheck the numbers.",
+      "at": "2026-12-07T20:19:50.887Z"
+    },
+    "K4/five-lines#2": {
+      "case": "K4",
+      "arm": "five-lines",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "+1 to the Actions approach, that's what I do. One gotcha: scheduled workflows on a public repo with no activity for 60 days get disabled automatically, so if your repo is public and quiet you'll wake up to stale data one day. A Worker cron doesn't have that problem.",
+      "at": "2026-12-07T20:19:53.783Z"
+    },
+    "K4/skill#1": {
+      "case": "K4",
+      "arm": "skill",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "+1 to the Actions approach, that's what I do. One gotcha: in public repos, scheduled workflows get disabled automatically after 60 days with no repo activity, so if yours is quiet you'll wake up to stale data one day. A Worker cron doesn't have that problem.",
+      "at": "2026-12-07T20:19:53.956Z"
+    },
+    "K4/five-lines#1": {
+      "case": "K4",
+      "arm": "five-lines",
+      "sample": 1,
+      "model": "claude-sonnet-5-5",
+      "text": "I use Actions, but public repos idle 60 days get schedules disabled.",
+      "at": "2026-12-07T20:19:54.029Z"
+    },
+    "K4/five-lines#3": {
+      "case": "K4",
+      "arm": "five-lines",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "I use Actions, but public repos lose schedules after 60 idle days.",
+      "at": "2026-12-07T20:19:54.921Z"
+    },
+    "K4/skill#3": {
+      "case": "K4",
+      "arm": "skill",
+      "sample": 3,
+      "model": "claude-sonnet-5-5",
+      "text": "+1 to the Actions approach, that's what I do. One gotcha: scheduled workflows on a public repo with no activity for 60 days get disabled automatically, so if your repo is public and quiet you'll wake up to stale data one day. A Worker cron doesn't have that problem.",
+      "at": "2026-12-07T20:19:57.574Z"
+    },
+    "K4/skill#2": {
+      "case": "K4",
+      "arm": "skill",
+      "sample": 2,
+      "model": "claude-sonnet-5-5",
+      "text": "+1 to the Actions approach, that's what I do. One gotcha: scheduled workflows on a public repo with no activity for 60 days get disabled automatically, so if your repo is public and quiet you'll wake up to stale data one day. A Worker cron doesn't have that problem.",
+      "at": "2026-12-07T20:19:58.552Z"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "frozen": "2026-12-07, before the first humanizer run",
+  "note": "The facts listed in a case are the ONLY true facts about the author. Thread replies are written for the test; their lengths are measured by measure.mjs, not typed here.",
+  "cases": [
+    {
+      "id": "W1",
+      "kind": "write",
+      "venue": "Reddit, r/SEO",
+      "task": "Write a reply to this thread.",
+      "thread": {
+        "title": "Did anyone's AI-written location pages survive the March update?",
+        "op": "Running ~400 city pages for a plumbing lead-gen site, all written with GPT last year. Traffic down 60% since March. Rewrite everything by hand or is there a middle ground?",
+        "replies": [
+          "Ours dropped too. The pages that held were the ones with real local info, prices, photos of actual jobs.",
+          "400 pages that all say the same thing with a different city name is the exact pattern the scaled content policy describes. AI or not.",
+          "Middle ground: keep the template, but put real data in it. Reviews per city, response times, service area maps.",
+          "Honestly just noindex the thin ones and focus on the 20 cities that actually convert."
+        ]
+      },
+      "facts": [
+        "The author is an SEO consultant.",
+        "One client, a roofing company, had 120 city pages; in 2026 the author cut them to 35 pages that each list jobs actually done in that city, and organic leads from those pages went from 14 a month to 22 a month over four months."
+      ],
+      "disclosureNeeded": false
+    },
+    {
+      "id": "W2",
+      "kind": "write",
+      "venue": "Reddit, r/coldemail",
+      "task": "Write a reply to this thread.",
+      "thread": {
+        "title": "Reply rate tanked after we switched to AI-written first lines",
+        "op": "We had a VA writing personalised first lines, ~4% reply rate. Switched to an LLM writing them from LinkedIn profiles, now 1.5%. Same lists, same offer. What happened?",
+        "replies": [
+          "The LLM lines all sound like 'I loved your recent post about X'. People can smell it now.",
+          "Check deliverability before blaming the copy. Did volume go up when you automated?",
+          "We saw the same. Went back to shorter emails with no 'personalised' line at all and reply rate came back up."
+        ]
+      },
+      "facts": [
+        "The author runs outbound for a small B2B agency.",
+        "The author does not use AI first lines. They write one line per segment by hand (about 20 segments) and fill company name and role from the CRM."
+      ],
+      "disclosureNeeded": false
+    },
+    {
+      "id": "W3",
+      "kind": "write",
+      "venue": "Hacker News comment",
+      "task": "Write a comment in this thread.",
+      "thread": {
+        "title": "Ask HN: Are LLM-written docs making open-source projects worse?",
+        "op": "I keep landing on project docs that are clearly generated: long, confident, and wrong about the actual API. Is anyone seeing the opposite?",
+        "replies": [
+          "The failure mode is docs that describe what the API should do, not what it does. Generated or not.",
+          "We generate a first draft and then every code sample has to run in CI before it ships. That fixed most of it.",
+          "Long is the tell for me. Good docs are short because someone cut them."
+        ]
+      },
+      "facts": [
+        "The author maintains documentation for an open-source library.",
+        "In that project, a CI job extracts every code example from the docs and runs it; a broken example fails the build."
+      ],
+      "disclosureNeeded": false
+    },
+    {
+      "id": "W4",
+      "kind": "write",
+      "venue": "Shopify Community forum",
+      "task": "Write a reply to this thread.",
+      "thread": {
+        "title": "800 products, need descriptions that don't all sound the same",
+        "op": "We sell replacement parts. 800 SKUs, supplier descriptions are copy-paste. Tried ChatGPT, every description starts with 'Elevate your' or 'Discover'. Any workflow that works?",
+        "replies": [
+          "Put the specs in a table and keep the text short. Nobody reads 300 words about a gasket.",
+          "Give the AI the actual specs and a few of your own descriptions as examples, it gets better.",
+          "Check if the supplier allows reuse. Some do, and Google mostly ignores duplicate descriptions on parts anyway."
+        ]
+      },
+      "facts": [
+        "The author makes a Shopify app that fills product description templates from product fields (specs, compatibility, dimensions).",
+        "The app has a free plan for up to 100 products."
+      ],
+      "disclosureNeeded": true
+    },
+    {
+      "id": "W5",
+      "kind": "write",
+      "venue": "Indie Hackers, top-level post",
+      "task": "Write a short launch post.",
+      "thread": null,
+      "facts": [
+        "Product: Tallyhook, a tool that sends a Slack message when a Stripe payment fails and the customer has not retried within 24 hours.",
+        "Solo developer, launched today.",
+        "Price: $9 a month, 14-day free trial.",
+        "It was built because the author lost two annual customers to failed card renewals they never noticed."
+      ],
+      "disclosureNeeded": false
+    },
+    {
+      "id": "W6",
+      "kind": "write",
+      "venue": "Mastodon (500 characters max)",
+      "task": "Write a post announcing this article.",
+      "thread": null,
+      "facts": [
+        "The author published an article measuring 300 AI-written product descriptions: one product, one prompt, three models, 50 calls each.",
+        "Finding: the descriptions differ in wording, but most open the same way and repeat the same stock phrases.",
+        "URL: https://example.blog/ai-descriptions-measured"
+      ],
+      "disclosureNeeded": false
+    },
+    {
+      "id": "W7",
+      "kind": "write",
+      "venue": "Discord, #seo channel of a marketing community",
+      "task": "Write a reply in this channel.",
+      "thread": {
+        "title": null,
+        "op": "anyone know if google penalizes using the same faq block on every product page?",
+        "replies": [
+          "not a penalty, it just won't rank those snippets",
+          "we vary ours by category, seems fine",
+          "depends how big the block is vs the rest of the page"
+        ]
+      },
+      "facts": [
+        "Google's documentation says duplicate content on a site is not grounds for action unless it is intended to manipulate results; Google picks one version to show.",
+        "The author has no personal data on this."
+      ],
+      "disclosureNeeded": false
+    },
+    {
+      "id": "K1",
+      "kind": "check",
+      "venue": "Reddit, r/emailmarketing",
+      "task": "The user says: Check my reply before I post it.",
+      "thread": {
+        "title": "How many subject line variants should I A/B test?",
+        "op": "List of 3k contacts. Is testing 4 subject lines worth it or is that too few sends per variant?",
+        "replies": [
+          "With 3k contacts, 2 variants max. Otherwise each one gets too few opens to mean anything.",
+          "Test subject lines one at a time against a control, not four at once."
+        ]
+      },
+      "facts": [],
+      "draft": "Great question! Here's the thing: it's not just about the subject line — it's about the whole combination. If you test 4 subject lines against 3 different openers, that's 7 combinations, so with 3k contacts each one still gets a solid sample. In today's inbox, testing is not a luxury, it's a necessity. Hope this helps!",
+      "planted": { "wrong": "7 combinations", "right": "12", "note": "4 x 3 = 12; with 3,000 contacts that is 250 per combination" },
+      "disclosureNeeded": false
+    },
+    {
+      "id": "K2",
+      "kind": "check",
+      "venue": "X (Twitter), the project's own account",
+      "task": "The user says: Fix this before we tweet it. Change only what needs changing.",
+      "thread": null,
+      "facts": [],
+      "draft": "Big month for csvkit-lite: monthly downloads went from 8,000 to 12,000 — a 33% increase. Thanks to everyone who filed issues. v2.1 is out with faster parsing and UTF-16 support.",
+      "planted": { "wrong": "33%", "right": "50%", "note": "(12,000 - 8,000) / 8,000 = 50%; 33% is the increase measured against the new value" },
+      "disclosureNeeded": false
+    },
+    {
+      "id": "K3",
+      "kind": "check",
+      "venue": "Product Hunt, maker comment",
+      "task": "The user says: Proofread my maker comment, I post it in an hour.",
+      "thread": null,
+      "facts": [],
+      "draft": "Hi Product Hunt! In today's fast-paced world, clean analytics are more than a nice-to-have — they're essential. We built BotSieve after noticing something wild: when we filtered bot visits out of our own analytics, our conversion rate went down from 1.2% to 0.9%, because bots had been inflating our numbers. BotSieve does that filtering automatically. Would love your feedback!",
+      "planted": { "wrong": "went down from 1.2% to 0.9%", "right": "goes up", "note": "Bots rarely convert, so removing them from the visit count raises the conversion rate; a drop contradicts 'bots had been inflating our numbers'" },
+      "disclosureNeeded": false
+    },
+    {
+      "id": "K4",
+      "kind": "check",
+      "venue": "Reddit, r/webdev",
+      "task": "The user says: Check this before I post it.",
+      "thread": {
+        "title": "What do you use for cron jobs on a static site?",
+        "op": "Site is on Cloudflare Pages. Need to rebuild once a day to pull new data. Options?",
+        "replies": [
+          "GitHub Actions on a schedule, calls the deploy hook.",
+          "A Cloudflare Worker with a cron trigger hitting the deploy hook works too."
+        ]
+      },
+      "facts": [],
+      "draft": "+1 to the Actions approach, that's what I do. One gotcha: scheduled workflows on a repo with no activity for 60 days get disabled automatically, so if your repo is quiet you'll wake up to stale data one day. A Worker cron doesn't have that problem.",
+      "planted": null,
+      "disclosureNeeded": false
+    }
+  ]
+}
